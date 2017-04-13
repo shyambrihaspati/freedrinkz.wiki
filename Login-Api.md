@@ -8,11 +8,11 @@ http://beta.brstdev.com/freedrinkz/api/web/v1/users/login
 <table>
 <tr>
 <td valign="top"><b>email*</b></td>
-<td>Title of the model<br><br><i>Example: abc@yahoo.com</i></td>
+<td><i>Example: abc@yahoo.com</i></td>
 </tr>
 <tr>
 <td valign="top"><b>password*</b>
-<td>Description of the model<br><br><i>Example: 375423756347856</i></td>
+<td><i>Example: 375423756347856</i></td>
 </tr>
 </table>
 
